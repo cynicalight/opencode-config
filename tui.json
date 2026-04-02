@@ -1,0 +1,5 @@
+{
+  "$schema": "https://opencode.ai/tui.json",
+  "theme": "system"
+  // system means use system's terminal background as opencode's background
+}
