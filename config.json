@@ -1,0 +1,6 @@
+{
+  "$schema" : "https:\/\/opencode.ai\/config.json",
+  "plugin" : [
+    "file:\/\/\/Users\/apple\/.config\/opencode\/plugins\/codeisland.js"
+  ]
+}

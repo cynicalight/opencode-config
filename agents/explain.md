@@ -4,7 +4,7 @@ mode: primary
 model: openai/gpt-5.4
 temperature: 0.1
 tools:
-  write: false
+  write: true
   edit: false
   bash: true
 ---
